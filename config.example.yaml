@@ -1,0 +1,56 @@
+telegram:
+  bot_token: ""
+  chat_id: ""
+
+openrouter:
+  api_key: ""
+  primary_model: "deepseek/deepseek-chat-v3-0324:free"
+  secondary_model: "google/gemini-2.0-flash-exp:free"
+
+platforms:
+  workzilla:
+    enabled: true
+    email: ""
+    password: ""
+    check_interval_min: 4
+    check_interval_max: 8
+  flru:
+    enabled: false
+    email: ""
+    password: ""
+    check_interval_min: 8
+    check_interval_max: 15
+
+filters:
+  min_budget: 150
+  max_budget: 5000
+  min_deadline_hours: 1.5
+  max_competitors: 15
+  allowed_task_types:
+    - rewrite
+    - translate
+    - seo_text
+    - product_description
+    - social_post
+    - article
+  keywords_blacklist:
+    - "уникальность 100%"
+    - "без AI"
+    - "живой автор"
+    - "антиплагиат"
+
+limits:
+  max_orders_per_day: 12
+  work_hours_start: 9
+  work_hours_end: 22
+  auto_mode: false
+
+delays:
+  after_login_min: 5
+  after_login_max: 12
+  before_submit_min: 300
+  before_submit_max: 1200
+  between_clicks_min: 0.4
+  between_clicks_max: 1.8
+  between_actions_min: 3
+  between_actions_max: 9

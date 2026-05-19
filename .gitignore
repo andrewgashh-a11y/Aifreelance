@@ -1,0 +1,11 @@
+config.yaml
+sessions/*.json
+logs/
+*.pyc
+__pycache__/
+.env
+freelancer.db
+*.db-shm
+*.db-wal
+.venv/
+venv/
